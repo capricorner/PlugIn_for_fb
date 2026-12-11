@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>FB 隱藏贊助貼文</title>
+<style>
+  body { font: 13px/1.5 system-ui, "Microsoft JhengHei", sans-serif; margin: 0; padding: 12px 14px; width: 260px; color: #1c1e21; }
+  h1 { font-size: 14px; margin: 0 0 10px; }
+  label { display: flex; align-items: center; gap: 6px; margin: 4px 0; cursor: pointer; }
+  fieldset { border: 1px solid #dadde1; border-radius: 6px; margin: 8px 0; padding: 6px 10px; }
+  fieldset:disabled { opacity: .5; }
+  legend { font-size: 12px; color: #65676b; padding: 0 4px; }
+  #stats { margin-top: 10px; padding-top: 8px; border-top: 1px solid #dadde1; color: #65676b; }
+  #stats strong { color: #1c1e21; }
+  #ads { margin: 4px 0 0; padding-left: 18px; max-height: 120px; overflow: auto; }
+</style>
+</head>
+<body>
+  <h1>FB 隱藏贊助貼文</h1>
+  <label><input type="checkbox" id="enabled"> 啟用</label>
+  <fieldset id="modes">
+    <legend>隱藏方式</legend>
+    <label><input type="radio" name="mode" value="hide"> 完全隱藏</label>
+    <label><input type="radio" name="mode" value="collapse"> 摺疊成一行提示</label>
+    <label style="margin-top:6px"><input type="checkbox" id="rail"> 也隱藏右欄「贊助」區</label>
+  </fieldset>
+  <div id="stats">讀取中…</div>
+  <script src="popup.js"></script>
+</body>
+</html>

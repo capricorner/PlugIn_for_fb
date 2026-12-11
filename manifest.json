@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "FB 隱藏贊助貼文",
+  "version": "0.2.0",
+  "description": "隱藏 Facebook 動態消息中標示「贊助」的貼文。",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "FB 隱藏贊助貼文",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
